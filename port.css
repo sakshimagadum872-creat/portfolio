@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eae7e6;
+    color: #111;
+    transition: 0.3s;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 30px;
+    background: rgb(44, 2, 87);
+    position: sticky;
+    top: 0;
+    color: #f6fafe;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+nav{
+    margin:30px;
+   
+}
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #f3f1f1;
+}
+nav a:hover{
+    color: #48c6ef;
+    transition: unset;
+        text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #6c63ff, #48c6ef);
+    color: white;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 100px;
+}
+.hero span {
+    color: rgb(229, 255, 0);
+}
+
+.hero-buttons button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* PROJECTS */
+.project-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: rgb(164, 7, 161);
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 10px;
+}
+
+/* CONTACT */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark header {
+    background: #1e1e1e;
+}
+
+.dark .project-card {
+    background: #2a2a2a;
+}
+.h2{
+    color: goldenrod;
+}
+#skills{
+    padding:80px;
+    text-align:center;
+}
+
+.skills-container{
+    width:70%;
+    margin:auto;
+}
+
+.skill{
+    margin:20px 0;
+}
+
+.skill span{
+    font-weight:bold;
+}
+
+.progress{
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress div{
+    color:white;
+    padding:8px;
+    text-align:right;
+    border-radius:20px;
+}
+
+.html{
+    width:95%;
+    background:#ff5722;
+}
+
+.css{
+    width:90%;
+    background:#2196F3;
+}
+
+.js{
+    width:75%;
+    background:#FFC107;
+}
+
+.python{
+    width:70%;
+    background:#4CAF50;
+}
+
